@@ -62,6 +62,14 @@ Successfully created the Ubuntu installation media.
 
 Boot functionality will be tested on the target computer.
 
+![Ubuntu Download](screenshots/01-Ubuntu-Download.png)
+
+![SHA-256 Verification](screenshots/02-SHA256-Verification.png)
+
+![Rufus Configuration](screenshots/03-Rufus-Configuration.png)
+
+![Bootable USB Created](screenshots/04-Bootable-USB-Created.png)
+
 ## Skills Demonstrated
 
 - Hardware identification
